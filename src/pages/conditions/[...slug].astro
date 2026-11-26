@@ -24,6 +24,19 @@ const related = entry.data.relatedConditions
   .map((slug) => allConditions.find((c) => c.id === slug))
   .filter(Boolean);
 
+// Focused landing pages that go deeper on one piece of a condition. Keeps those
+// pages reachable from the site (not just the sitemap) for crawlers and visitors.
+const focusedPagesByCondition: Record<string, Array<{ href: string; title: string; blurb: string }>> = {
+  'hormone-imbalance': [
+    { href: '/pcos-mason-oh', title: 'PCOS testing in Mason, OH', blurb: 'For women who already have the diagnosis and still want the explanation.' },
+  ],
+  fatigue: [
+    { href: '/low-ferritin-mason-oh', title: 'Low ferritin', blurb: 'The iron storage number a standard CBC never measures.' },
+    { href: '/mono-epstein-barr-mason-oh', title: 'Mono and Epstein-Barr', blurb: 'EBV antibody testing alongside thyroid antibodies, ferritin, and vitamin D.' },
+  ],
+};
+const focusedPages = focusedPagesByCondition[entry.id] ?? [];
+
 const relatedPosts = entry.data.relatedPosts
   .map((slug) => allPosts.find((p) => p.id === slug))
   .filter(Boolean);
@@ -144,9 +157,25 @@ const pageJsonLd = faqSchema
         </section>
       )}
 
-      <p class="cond-byline">{bylines.reviewed} — Doctor of Chiropractic, {clinic.brandName}</p>
+      <p class="cond-byline">{bylines.reviewed}, Doctor of Chiropractic, {clinic.brandName}</p>
     </SectionContainer>
   </article>
+
+  {focusedPages.length > 0 && (
+    <SectionContainer width="prose" spacing="lg">
+      <h2>Go Deeper</h2>
+      <ul class="related-list">
+        {focusedPages.map((f) => (
+          <li>
+            <a href={f.href}>
+              <strong>{f.title}</strong>
+              <span>{f.blurb}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </SectionContainer>
+  )}
 
   {related.length > 0 && (
     <SectionContainer width="prose" spacing="lg" background="paper-soft">

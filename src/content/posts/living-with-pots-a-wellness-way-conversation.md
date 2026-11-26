@@ -9,7 +9,7 @@ categories: [autoimmune, immune, nervous-system]
 readTime: 6 min read
 complianceReviewed: false
 sourceUrl: "https://www.thewellnesswaymason.com/post/living-with-pots-a-wellness-way-conversation"
-seoTitle: "Living with POTS: A Wellness-Way Conversation"
+seoTitle: "Living with POTS: A Functional Approach"
 seoDescription: "Living with POTS? Learn how The Wellness Way - Mason's functional approach helps manage dizziness, fatigue & brain fog through thorough testing that asks why."
 ---
 

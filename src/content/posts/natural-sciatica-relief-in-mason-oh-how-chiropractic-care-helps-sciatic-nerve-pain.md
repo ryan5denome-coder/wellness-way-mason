@@ -11,7 +11,7 @@ readTime: 6 min read
 complianceReviewed: false
 sourceUrl: "https://www.thewellnesswaymason.com/post/natural-sciatica-relief-in-mason-oh-how-chiropractic-care-helps-sciatic-nerve-pain"
 seoTitle: "Natural Sciatica Relief in Mason, OH"
-seoDescription: "Sciatica relief in Mason, OH. Dr. Ryan DeNome, DC explains the real causes of sciatic nerve pain (disc, piriformis, SI joint) and how chiropractic addresses each."
+seoDescription: "Sciatica relief in Mason, OH. Dr. Ryan DeNome, DC explains common sources of sciatic nerve pain (disc, piriformis, SI joint) and how chiropractic helps each."
 ---
 
 It usually starts in the lower back, then travels: a sharp, electric line of pain running through the buttock and down the back of one leg. Some people describe it as burning, some as a deep ache, some as pins and needles that won't quit. Sitting makes it worse. So does standing too long. Sleep becomes a negotiation. If that's you, what you're describing is **sciatica**, and it's one of the most common reasons people in Mason come to see us.

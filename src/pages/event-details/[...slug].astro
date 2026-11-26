@@ -48,8 +48,8 @@ const eventSchema = {
 ---
 
 <BaseLayout
-  title={event.data.title}
-  description={event.data.excerpt ?? clinic.tagline}
+  title={event.data.seoTitle ?? event.data.title}
+  description={event.data.seoDescription ?? event.data.excerpt ?? clinic.tagline}
   ogImage={event.data.image}
   jsonLd={[eventSchema]}
 >

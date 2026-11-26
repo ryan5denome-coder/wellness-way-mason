@@ -40,6 +40,8 @@ const events = defineCollection({
     rsvpUrl: z.string().optional(),
     excerpt: z.string().optional(),
     sourceUrl: z.string().optional(),
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
   }),
 });
 

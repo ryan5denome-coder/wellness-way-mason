@@ -2,17 +2,19 @@
 title: "Pop-Up Chiropractic at Chasing Cali Collective"
 date: "2026-05-30T08:00:00-04:00"
 endDate: "2026-05-30T13:00:00-04:00"
-location: "Chasing Cali Collective — 418 W Benson St, Reading, OH 45215"
+location: "Chasing Cali Collective, 418 W Benson St, Reading, OH 45215"
 recurring: false
 image: "/images/events/chasing-cali-pop-up.jpg"
-imageAlt: "Dr. DeNome's pop-up setup at Chasing Cali Collective — adjustment table, intake clipboard, and a banner listing the symptoms and patterns we see most (hormones, trauma, toxins, thoughts)"
+imageAlt: "Dr. DeNome's pop-up setup at Chasing Cali Collective: adjustment table, intake clipboard, and a banner listing the symptoms and patterns we see most (hormones, trauma, toxins, thoughts)"
 rsvpUrl: "https://calendly.com/rdenome-thewellnessway"
-excerpt: "Catch Dr. Ryan at Chasing Cali Collective on Saturday, May 30: pop-up chiropractic adjustments alongside coffee, spa services, and the rest of the Cali crew. 8 AM–1 PM."
+excerpt: "Catch Dr. Ryan at Chasing Cali Collective on Saturday, May 30: pop-up chiropractic adjustments alongside coffee, spa services, and the rest of the Cali crew. 8 AM to 1 PM."
+seoTitle: "Pop-Up Chiropractic at Chasing Cali"
+seoDescription: "Dr. Ryan's pop-up chiropractic adjustments at Chasing Cali Collective in Reading, OH, with coffee and spa services. Saturday, May 30, 8 AM to 1 PM."
 ---
 
 ## When & Where
 
-**Saturday, May 30, 2026 · 8:00 AM – 1:00 PM**
+**Saturday, May 30, 2026 · 8:00 AM to 1:00 PM**
 
 **Chasing Cali Collective**
 418 W Benson St, Reading, OH 45215
@@ -45,7 +47,7 @@ Card and HSA/FSA accepted. No cash.
 - **Everyone:** a targeted chiropractic adjustment from Dr. DeNome
 - A few minutes to ask anything you've been curious about: labs, the 3 T's framework, whether what we do could help with the specific issue you're dealing with
 
-Each visit runs about 15–20 minutes. Wear comfortable clothes you can move in.
+Each visit runs about 15 to 20 minutes. Wear comfortable clothes you can move in.
 
 <a href="https://calendly.com/rdenome-thewellnessway" class="event-cta" target="_blank" rel="noopener">Book Your Adjustment →</a>
 
