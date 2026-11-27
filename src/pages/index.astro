@@ -127,7 +127,7 @@ const credentials = [
 // flex row has no width until it loads, and the SVG with no width/height
 // attribute collapsed to nothing, which is why the wall used to look sparse.
 const labPartners = [
-  { src: '/images/partners/access.png', alt: 'Access Medical Labs', width: 548, height: 130 },
+  { src: '/images/partners/access.webp', alt: 'Access Medical Labs', width: 337, height: 80 },
   { src: '/images/partners/dutch.svg', alt: 'Dutch Test by Precision Analytical', width: 120, height: 26 },
   { src: '/images/partners/genova.svg', alt: 'Genova Diagnostics', width: 159, height: 56 },
   { src: '/images/partners/immunolabs.jpg', alt: 'ImmunoLabs', width: 340, height: 100 },
@@ -184,7 +184,7 @@ const heroPhotos = [
                   src={photo.src}
                   alt={photo.alt}
                   widths={[360, 540, 720, 900]}
-                  sizes="(min-width: 1024px) 420px, 70vw"
+                  sizes="(min-width: 1024px) 352px, min(84vw, 352px)"
                   loading={i === 0 ? 'eager' : 'lazy'}
                   fetchpriority={i === 0 ? 'high' : undefined}
                   quality={80}

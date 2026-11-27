@@ -12,6 +12,9 @@ export default defineConfig({
 
   build: {
     format: 'file',
+    // Inline page CSS into the HTML: removes two render-blocking requests on
+    // first paint (PageSpeed flagged ~0.7s on mobile). ~15 KB per page.
+    inlineStylesheets: 'always',
   },
 
   integrations: [

@@ -1,4 +1,11 @@
 ---
+// Self-hosted fonts (were Google Fonts: a render-blocking third-party request
+// that cost ~1s on mobile PageSpeed). Bundled with the site CSS, latin subset
+// downloads only via unicode-range. Inter italic was never loaded, so it isn't now.
+import '@fontsource-variable/inter/wght.css';
+import '@fontsource-variable/lora/wght.css';
+import '@fontsource-variable/lora/wght-italic.css';
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import '../styles/global.css';
 import { clinic, site } from '../lib/site';
 import { jsonLdString, localBusiness, personSchema } from '../lib/schema';
@@ -140,13 +147,8 @@ const allJsonLd = skipDefaultSchema
     <link rel="manifest" href="/manifest.json" />
     <meta name="theme-color" content="#80b741" />
 
-    <!-- Brand fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
-    />
+    <!-- Brand fonts: self-hosted; preload the one every page paints first -->
+    <link rel="preload" href={interLatin} as="font" type="font/woff2" crossorigin />
 
     <!-- Sitemap + RSS -->
     <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />

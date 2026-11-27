@@ -71,15 +71,15 @@
   /* === Typography === */
   /* Lora: warm serif for headlines (uipro: calm wellness mood) */
   /* Inter: precise sans for body (better legibility than Raleway for medical copy) */
-  --font-display: "Lora", Georgia, "Times New Roman", serif;
+  --font-display: "Lora Variable", "Lora", Georgia, "Times New Roman", serif;
   /* Display direction (Nov 2026): headlines are Inter at heavy weight, set
      tight. Lora stays as the brand's serif voice: wordmark, slogans, quotes
      and the short "turn" lines. --font-display is kept pointing at Lora so
      those accents keep working; headings use --font-heading. */
-  --font-heading: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: "Inter Variable", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --tracking-display: -0.04em;
   --tracking-heading: -0.025em;
-  --font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Inter Variable", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   --text-xs: 0.8125rem;
   --text-sm: 0.9375rem;
