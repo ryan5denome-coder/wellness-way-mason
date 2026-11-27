@@ -72,3 +72,20 @@
 /knead-to-know /knead 301
 /bread /knead 301
 /glutenfree /knead 301
+
+# Wix-era URLs still in the Wayback Machine that 404'd after migration (audit 2026-11-27).
+# Any backlink pointing at these was dead; 301s pass that link equity to the live page.
+/aboutus /about-us 301
+/ourapproach /our-approach 301
+/findmycondition /find-my-condition 301
+/ourblog /blog 301
+/ourservices /our-services 301
+/blog/hashtags/* /blog 301
+/blog/tags/* /blog 301
+/blog/categories/* /blog 301
+/members-area/* / 301
+/_files/ugd/629639_3d325cfd54e042a49d3e41b09aac231d.pdf /pricing 301
+/event-details/cincy-crunchy-book-study-2026-01-29-19-30 /event-details/cincy-crunchy-book-study 301
+/event-details/cincy-crunchy-book-study-2026-02-26-19-30 /event-details/cincy-crunchy-book-study 301
+/event-details/cincy-crunchy-book-study-2026-03-26-19-30 /event-details/cincy-crunchy-book-study 301
+/event-details/cincy-crunchy-book-study-2026-04-30-19-30 /event-details/cincy-crunchy-book-study 301
