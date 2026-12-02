@@ -30,6 +30,8 @@ const REDEEM_BY = 'January 31, 2027';
   description="Claim the free new patient visit on your Gift of Health card from The Wellness Way - Mason. Leave your details and we'll reach out to schedule."
 >
   <main class="gift">
+   <div class="g-grid">
+    <div class="g-left">
     <header class="g-head">
       <img class="g-logo" src="/images/brand/tww-logo.webp" alt="The Wellness Way" width="800" height="308" />
       <p class="g-eyebrow">A holiday gift for you</p>
@@ -41,6 +43,17 @@ const REDEEM_BY = 'January 31, 2027';
       <p class="g-meta">{owner.honorificPrefix} Ryan DeNome, Doctor of Chiropractic &middot; {clinic.address.addressLocality}, {clinic.address.addressRegion}</p>
     </header>
 
+    <div class="g-desk">
+      <img class="g-card" src="/images/gift/gift-of-health-card.webp" alt="The Gift of Health card" width="1050" height="600" loading="lazy" />
+      <ul class="g-incl">
+        <li><strong>Chiropractic:</strong> exam and first adjustment</li>
+        <li><strong>Health restoration:</strong> intake and a review of the labs you bring</li>
+        <li>Pick either one. Not sure? We'll help you decide.</li>
+      </ul>
+    </div>
+    </div>
+
+    <div class="g-right">
     <form class="g-form" id="gift-form" action={FORMSPREE} method="POST">
       <input type="hidden" name="_subject" value="Gift of Health card: new claim" />
       <input type="hidden" name="source" value="Gift of Health card (QR)" />
@@ -105,6 +118,8 @@ const REDEEM_BY = 'January 31, 2027';
       <p>We got your info and we'll reach out soon to schedule your free visit.</p>
       <p>Can't wait? Call us at <a href={`tel:${clinic.phoneTel}`}>{clinic.phone}</a>.</p>
     </div>
+    </div>
+   </div>
 
     <footer class="g-fine">
       <p>
@@ -218,5 +233,35 @@ const REDEEM_BY = 'January 31, 2027';
     .g-fine p { margin: 0 0 0.6rem; }
     .g-fine a { color: #cadab2; }
     @media (max-width: 380px) { .row { grid-template-columns: 1fr; } }
+
+    /* Desktop: message + card on the left, form on the right. Mobile is unchanged. */
+    .g-desk { display: none; }
+    @media (min-width: 960px) {
+      .gift { max-width: 72rem; padding: 4rem 2.5rem 3rem; }
+      .g-grid { display: grid; grid-template-columns: 1fr 30rem; gap: 4.5rem; align-items: start; }
+      .g-left { position: sticky; top: 3rem; }
+      .g-head { text-align: left; }
+      .g-logo { margin: 0 0 2rem; width: 170px; }
+      h1 { font-size: clamp(3.6rem, 5.4vw, 4.75rem); margin: 0.5rem 0 1.25rem; }
+      .g-lede { font-size: 1.2rem; max-width: 32rem; }
+      .g-meta { margin-bottom: 2.25rem; }
+      .g-desk { display: block; }
+      .g-card {
+        width: 100%; max-width: 30rem; height: auto; display: block; border-radius: 10px;
+        transform: rotate(-2.5deg); box-shadow: 0 24px 50px rgba(0,0,0,0.45), 0 0 0 1px rgba(255,255,255,0.06);
+        margin: 0 0 2.25rem 0.5rem;
+      }
+      .g-incl { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.7rem; max-width: 32rem; }
+      .g-incl li { position: relative; padding-left: 1.6rem; line-height: 1.5; color: #e4e3d8; }
+      .g-incl li::before {
+        content: ""; position: absolute; left: 0; top: 0.45em; width: 0.7rem; height: 0.7rem;
+        border-radius: 50%; background: #80b741; box-shadow: 0 0 0 3px rgba(128,183,65,0.25);
+      }
+      .g-incl strong { color: #f6f2ea; }
+      .g-form, .g-done { padding: 2rem; }
+      .row { grid-template-columns: 1fr 1fr; }
+      .g-fine { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1);
+        display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; font-size: 0.78rem; }
+    }
   </style>
 </BaseLayout>
