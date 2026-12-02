@@ -24,6 +24,8 @@ export default defineConfig({
         !page.includes('/style-guide') &&
         // /links is the link-in-bio hub — noindex, so keep it out of the sitemap too
         !page.includes('/links') &&
+        // /gift is the Gift of Health card's QR destination: noindex, card holders only
+        !page.includes('/gift') &&
         !page.includes('/uploads/') &&
         !page.includes('/_'),
       changefreq: 'weekly',

@@ -1,0 +1,222 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { clinic, owner } from '../lib/site';
+
+/**
+ * /gift — destination of the QR code on the printed "Gift of Health" holiday card
+ * (Dec 2026). There is no online booking for this offer: the visitor leaves their
+ * details and the front desk reaches out to schedule.
+ *
+ * Bare (no header/footer/sticky bar) and noIndex: it exists only for card holders.
+ * Excluded from the sitemap in astro.config.mjs.
+ *
+ * Posts to the same Formspree form as ContactForm (emails the clinic inbox), via
+ * fetch + JSON so the success state shows inline (no redirect needed).
+ * No PHI is collected: name, contact details, visit type and timing only.
+ *
+ * Ohio OAC 4734-9-02(D): a free-service offer must state what is free and what is
+ * not, so the card's disclaimer is repeated verbatim below. (E)-(G): DC name and
+ * "Doctor of Chiropractic" appear in the header. Keep both if this page is edited.
+ */
+const FORMSPREE = 'https://formspree.io/f/mojrpepv';
+const REDEEM_BY = 'January 31, 2027';
+---
+
+<BaseLayout
+  bare
+  noIndex
+  title="The Gift of Health | Claim Your Free Visit | The Wellness Way - Mason"
+  appendBrand={false}
+  description="Claim the free new patient visit on your Gift of Health card from The Wellness Way - Mason. Leave your details and we'll reach out to schedule."
+>
+  <main class="gift">
+    <header class="g-head">
+      <img class="g-logo" src="/images/brand/tww-logo.webp" alt="The Wellness Way" width="800" height="308" />
+      <p class="g-eyebrow">A holiday gift for you</p>
+      <h1>The Gift <em>of Health</em></h1>
+      <p class="g-lede">
+        Someone gave you a <strong>free new patient visit</strong>. Fill this out and our team will
+        reach out to find a time that works for you.
+      </p>
+      <p class="g-meta">{owner.honorificPrefix} Ryan DeNome, Doctor of Chiropractic &middot; {clinic.address.addressLocality}, {clinic.address.addressRegion}</p>
+    </header>
+
+    <form class="g-form" id="gift-form" action={FORMSPREE} method="POST">
+      <input type="hidden" name="_subject" value="Gift of Health card: new claim" />
+      <input type="hidden" name="source" value="Gift of Health card (QR)" />
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="honeypot" />
+
+      <div class="row">
+        <div class="field">
+          <label for="g-first">First name <span class="req">*</span></label>
+          <input id="g-first" name="first_name" autocomplete="given-name" required />
+        </div>
+        <div class="field">
+          <label for="g-last">Last name <span class="req">*</span></label>
+          <input id="g-last" name="last_name" autocomplete="family-name" required />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="g-phone">Phone <span class="req">*</span></label>
+        <input id="g-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required />
+      </div>
+
+      <div class="field">
+        <label for="g-email">Email <span class="hint">(optional)</span></label>
+        <input id="g-email" name="email" type="email" autocomplete="email" />
+      </div>
+
+      <fieldset class="field">
+        <legend>Which visit would you like? <span class="req">*</span></legend>
+        <label class="choice"><input type="radio" name="visit" value="Chiropractic" required /> Chiropractic</label>
+        <label class="choice"><input type="radio" name="visit" value="Health restoration" /> Health restoration</label>
+        <label class="choice"><input type="radio" name="visit" value="Not sure yet" /> Not sure yet, help me decide</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="g-time">Best time to reach you</label>
+        <select id="g-time" name="best_time">
+          <option>Any time</option>
+          <option>Morning</option>
+          <option>Afternoon</option>
+          <option>Evening</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="g-from">Who gave you the card? <span class="hint">(optional)</span></label>
+        <input id="g-from" name="gift_from" />
+      </div>
+
+      <label class="consent">
+        <input type="checkbox" name="ok_to_contact" value="Yes" required />
+        <span>It's OK for The Wellness Way - Mason to call or text me about scheduling this visit. <span class="req">*</span></span>
+      </label>
+
+      <p class="phi-note">Please don't include medical history or symptoms here. We'll go over everything at your visit.</p>
+
+      <button type="submit" class="g-btn">Claim My Free Visit</button>
+      <p class="g-error" role="alert" hidden>Something went wrong sending that. Please call us at <a href={`tel:${clinic.phoneTel}`}>{clinic.phone}</a>.</p>
+    </form>
+
+    <div class="g-done" id="gift-done" hidden tabindex="-1">
+      <h2>You're all set.</h2>
+      <p>We got your info and we'll reach out soon to schedule your free visit.</p>
+      <p>Can't wait? Call us at <a href={`tel:${clinic.phoneTel}`}>{clinic.phone}</a>.</p>
+    </div>
+
+    <footer class="g-fine">
+      <p>
+        <strong>Free:</strong> one new patient visit. Chiropractic includes an exam and first adjustment;
+        health restoration includes an intake and a review of labs you bring. <strong>Not included:</strong>
+        lab testing, follow-up visits, supplements or any other service. Anything with a fee is priced and
+        signed for before it is provided. New patients only. One per person. No cash value. Redeem by {REDEEM_BY}.
+      </p>
+      <p>
+        Health restoration new patient visits go from $99 to $175 on February 1, 2027. Chiropractic stays $99.
+      </p>
+      <p>
+        {clinic.brandName} &middot; {clinic.address.streetAddress}, {clinic.address.addressLocality},
+        {clinic.address.addressRegion} {clinic.address.postalCode} &middot;
+        <a href={`tel:${clinic.phoneTel}`}>{clinic.phone}</a>
+      </p>
+    </footer>
+  </main>
+
+  <script is:inline>
+    (() => {
+      const form = document.getElementById('gift-form');
+      const done = document.getElementById('gift-done');
+      const err = form.querySelector('.g-error');
+      const btn = form.querySelector('.g-btn');
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        err.hidden = true;
+        btn.disabled = true;
+        btn.textContent = 'Sending…';
+        try {
+          const res = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { Accept: 'application/json' },
+          });
+          if (!res.ok) throw new Error(String(res.status));
+          form.hidden = true;
+          done.hidden = false;
+          done.focus();
+        } catch (_) {
+          err.hidden = false;
+          btn.disabled = false;
+          btn.textContent = 'Claim My Free Visit';
+        }
+      });
+    })();
+  </script>
+
+  <style>
+    :global(body) { background: #22332a; }
+    .gift {
+      max-width: 34rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+      color: #f6f2ea;
+      font-family: var(--font-body);
+    }
+    .g-head { text-align: center; }
+    .g-logo {
+      width: 150px; height: auto; margin: 0 auto 1.5rem; display: block;
+      background: #f4e9df; padding: 0.6rem 0.9rem; border-radius: var(--radius-md);
+    }
+    .g-eyebrow {
+      font-size: var(--text-xs); letter-spacing: 0.22em; text-transform: uppercase;
+      font-weight: 600; color: #cadab2; margin: 0;
+    }
+    h1 {
+      font-family: var(--font-heading); font-weight: 400; font-size: clamp(2.6rem, 11vw, 3.4rem);
+      line-height: 0.95; margin: 0.4rem 0 1rem; color: #f6f2ea;
+    }
+    h1 em { color: #cadab2; }
+    .g-lede { font-size: var(--text-base); line-height: 1.55; margin: 0 0 0.6rem; color: #f6f2ea; }
+    .g-lede strong { color: #fff; }
+    .g-meta { font-size: var(--text-sm); color: #b9c2b0; margin: 0 0 1.75rem; }
+
+    .g-form, .g-done {
+      background: #f4e9df; color: #1f2222; border-radius: var(--radius-lg, 16px);
+      padding: 1.5rem; display: grid; gap: 1.1rem;
+      box-shadow: 0 0 0 3px #8c2f39, 0 18px 40px rgba(0,0,0,0.3);
+    }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+    .field { display: grid; gap: 0.35rem; border: 0; padding: 0; margin: 0; min-width: 0; }
+    label, legend { font-weight: 600; font-size: var(--text-sm); color: #1f2222; }
+    .req { color: #8c2f39; }
+    .hint { font-weight: 400; color: var(--color-mute); }
+    input:not([type="radio"]):not([type="checkbox"]), select {
+      width: 100%; font: inherit; font-size: 16px; padding: 0.7rem 0.8rem;
+      border: 1px solid #c9bfb0; border-radius: var(--radius-md, 10px); background: #fff; color: #1f2222;
+    }
+    input:focus-visible, select:focus-visible { outline: 2px solid #4d7326; outline-offset: 1px; border-color: #4d7326; }
+    .choice { display: flex; align-items: center; gap: 0.55rem; font-weight: 400; padding: 0.35rem 0; }
+    .choice input, .consent input { width: 1.15rem; height: 1.15rem; accent-color: #4d7326; flex: none; }
+    .consent { display: flex; gap: 0.6rem; align-items: flex-start; font-weight: 400; line-height: 1.45; }
+    .consent input { margin-top: 0.15rem; }
+    .phi-note { font-size: var(--text-xs); color: var(--color-mute); margin: 0; }
+    .g-btn {
+      font: inherit; font-weight: 700; font-size: 1.05rem; color: #fff; background: #4d7326;
+      border: 0; border-radius: var(--radius-pill, 999px); padding: 0.95rem 1.2rem; cursor: pointer;
+      transition: background var(--duration-fast, 150ms) var(--ease-soft, ease);
+    }
+    .g-btn:hover { background: #3f5f1f; }
+    .g-btn:disabled { opacity: 0.7; cursor: progress; }
+    .g-error { color: #8c2f39; font-size: var(--text-sm); margin: 0; }
+    .g-done { text-align: center; }
+    .g-done h2 { font-family: var(--font-heading); font-weight: 400; font-size: 2rem; margin: 0; color: #1f2222; }
+    .g-done p { margin: 0; }
+    .g-done a, .g-error a { color: #4d7326; font-weight: 600; }
+    .honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    .g-fine { margin-top: 1.75rem; font-size: 0.72rem; line-height: 1.5; color: #b9c2b0; }
+    .g-fine p { margin: 0 0 0.6rem; }
+    .g-fine a { color: #cadab2; }
+    @media (max-width: 380px) { .row { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>
