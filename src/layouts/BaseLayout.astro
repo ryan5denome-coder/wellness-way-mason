@@ -29,6 +29,12 @@ interface Props {
   /** Skip the global LocalBusiness schema if a more specific schema is on this page. */
   skipDefaultSchema?: boolean;
   /**
+   * Override the header and mobile book-bar link. Defaults to the Neo
+   * scheduling URL. Landing pages that must not send people straight to Neo
+   * pass an on-site path instead.
+   */
+  bookHref?: string;
+  /**
    * Chrome-free mode: no Header, Footer, or StickyBookBar. For standalone
    * destinations like /links that are entered from an off-site profile and
    * exist only to route the visitor onward.
@@ -45,6 +51,7 @@ const {
   jsonLd = [],
   skipDefaultSchema = false,
   bare = false,
+  bookHref,
 } = Astro.props;
 
 // Append the parent brand "The Wellness Way" (not the full local franchise
@@ -164,12 +171,12 @@ const allJsonLd = skipDefaultSchema
   <body>
     <PageLoader />
     <a href="#main" class="skip-link">Skip to main content</a>
-    {!bare && <Header />}
+    {!bare && <Header bookHref={bookHref} />}
     <main id="main">
       <slot />
     </main>
     {!bare && <Footer />}
-    {!bare && <StickyBookBar />}
+    {!bare && <StickyBookBar bookHref={bookHref} />}
     <script>
       import Lenis from 'lenis';
 

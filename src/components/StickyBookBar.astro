@@ -8,15 +8,23 @@
  * header CTA on phones. Desktop renders nothing (display: none).
  */
 import { clinic } from '../lib/site';
+
+interface Props {
+  /** On-site or external booking link. Defaults to the Neo scheduling URL. */
+  bookHref?: string;
+}
+
+const { bookHref = clinic.bookingUrl } = Astro.props;
+const bookExternal = /^https?:\/\//.test(bookHref);
 ---
 
 <div class="bookbar-sentinel" aria-hidden="true"></div>
 <div class="bookbar" data-visible="false">
   <a
     class="bookbar-cta"
-    href={clinic.bookingUrl}
-    target="_blank"
-    rel="noopener noreferrer"
+    href={bookHref}
+    target={bookExternal ? '_blank' : undefined}
+    rel={bookExternal ? 'noopener noreferrer' : undefined}
   >
     <span>Book Appointment</span>
     <svg
