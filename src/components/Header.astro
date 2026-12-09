@@ -11,6 +11,13 @@ const navItems = [
   { label: 'Contact', href: '/contact' },
 ];
 
+interface Props {
+  /** On-site or external booking link. Defaults to the Neo scheduling URL. */
+  bookHref?: string;
+}
+
+const { bookHref = clinic.bookingUrl } = Astro.props;
+const bookExternal = /^https?:\/\//.test(bookHref);
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 ---
 
@@ -61,7 +68,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     </nav>
 
     <div class="header-cta">
-      <Button href={clinic.bookingUrl} variant="primary" size="sm" external={true}>
+      <Button href={bookHref} variant="primary" size="sm" external={bookExternal}>
         Book Appointment
       </Button>
     </div>
