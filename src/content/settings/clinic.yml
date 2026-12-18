@@ -37,5 +37,5 @@ ga4Id: ""
 metaPixelId: ""
 # PostHog project API key (starts with phc_). Public by design: it can only
 # send events, not read them. Empty = no analytics loads at all.
-posthogKey: ""
+posthogKey: "phc_p9qqjB8VEDJSnDv84QAWqUKueHDDx8CbT76Mqvg6wJNb"
 gtmId: ""
