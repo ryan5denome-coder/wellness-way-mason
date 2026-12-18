@@ -4,7 +4,7 @@ import SectionContainer from '../components/SectionContainer.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { clinic } from '../lib/site';
 
-const lastUpdated = '2026-05-10';
+const lastUpdated = '2026-12-18';
 ---
 
 <BaseLayout
@@ -49,8 +49,9 @@ const lastUpdated = '2026-05-10';
         may capture your IP address, device type, browser, pages visited, and referrer URL.
       </li>
       <li>
-        <strong>Cookies and similar technologies.</strong> The Site itself sets only essential
-        first-party storage needed to render pages. Embedded third-party services (Google Maps,
+        <strong>Cookies and similar technologies.</strong> The Site sets essential first-party
+        storage needed to render pages, plus a first-party cookie and browser storage used by our
+        analytics tool (described in section 4) to tell one visit from the next. Embedded third-party services (Google Maps,
         Google reCAPTCHA on the newsletter form, MailerLite's embedded form script, and any future
         analytics tag) may set their own cookies or use similar technologies when their content
         loads. You can block or delete cookies in your browser settings; doing so may affect the
@@ -119,10 +120,15 @@ const lastUpdated = '2026-05-10';
         enter is governed by Neo Platform's privacy policy.
       </li>
       <li>
-        <strong>Web analytics.</strong> If we enable analytics in the future (for example, Google
-        Analytics 4), this policy will be updated to reflect the tool, the data collected, and how
-        you can opt out. As of the &ldquo;Last updated&rdquo; date above, no third-party analytics
-        tag is active on this Site.
+        <strong>Web analytics (PostHog).</strong> We use PostHog to understand how the Site is used
+        so we can make it easier to navigate. It records pages viewed, time on page, how far you
+        scroll, which links and buttons you click, your general location (city or region, derived
+        from your IP address), device and browser type, and the page that referred you. It may also
+        record an anonymous replay of your mouse movement, scrolling, and clicks. Everything you
+        type into a form, and all text inside forms, is masked and never recorded. We do not
+        connect this data to your name, email, or patient record, and we never use it to identify
+        you. You can block it with your browser's privacy settings or a content blocker. PostHog's
+        privacy policy is at <a href="https://posthog.com/privacy">posthog.com/privacy</a>.
       </li>
     </ul>
     <p>

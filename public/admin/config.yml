@@ -309,4 +309,5 @@ collections:
           - { label: LinkedIn URL (Dr. Ryan), name: linkedinUrl, widget: string, required: false }
           - { label: GA4 measurement ID, name: ga4Id, widget: string, required: false, hint: "e.g., 'G-XXXXXXXXXX'. Set after launch." }
           - { label: Meta Pixel ID, name: metaPixelId, widget: string, required: false }
+          - { label: PostHog project key, name: posthogKey, widget: string, required: false, hint: "Starts with phc_. Turns on site analytics. Leave empty to turn it off." }
           - { label: GTM ID, name: gtmId, widget: string, required: false }

@@ -31,6 +31,7 @@ interface ClinicYaml {
   linkedinUrl?: string;
   ga4Id?: string;
   metaPixelId?: string;
+  posthogKey?: string;
   gtmId?: string;
 }
 
@@ -159,6 +160,7 @@ export const clinic = {
   analytics: {
     ga4Id: settings.ga4Id ?? '',
     metaPixelId: settings.metaPixelId ?? '',
+    posthogKey: settings.posthogKey ?? '',
     gtmId: settings.gtmId ?? '',
   },
 };

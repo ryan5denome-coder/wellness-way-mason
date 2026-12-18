@@ -175,6 +175,9 @@ const websiteId = `${formId}-website`;
             if (typeof window.fbq === 'function') {
               window.fbq('track', 'Lead', { content_name: section.dataset.guide });
             }
+            if (window.posthog && typeof window.posthog.capture === 'function') {
+              window.posthog.capture('guide_signup', { guide: section.dataset.guide });
+            }
 
             const isWorkshop = section.dataset.guide === 'workshop';
 

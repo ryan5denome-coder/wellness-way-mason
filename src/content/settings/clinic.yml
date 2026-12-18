@@ -35,4 +35,7 @@ youtubeUrl: "https://www.youtube.com/@TheWellnessWay-Mason"
 linkedinUrl: "https://www.linkedin.com/in/ryan-denome-687899313/"
 ga4Id: ""
 metaPixelId: ""
+# PostHog project API key (starts with phc_). Public by design: it can only
+# send events, not read them. Empty = no analytics loads at all.
+posthogKey: ""
 gtmId: ""
