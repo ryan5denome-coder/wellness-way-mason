@@ -18,10 +18,13 @@ import { clinic } from '../lib/site';
  *
  * Quotes are public patient reviews, trimmed with ellipses only. The page
  * does not name where they were posted. Header and mobile book bar point
- * at /first-visit with the same campaign params, not at the scheduling portal.
+ * at /first-visit, not at the scheduling portal.
  */
 
-const bookHref = '/first-visit?utm_source=instagram&utm_medium=dm&utm_campaign=mg01';
+// Plain link on purpose: the page is now linked from the bio page, Pricing,
+// the homepage and the footer. PostHog keeps each visit's real source from
+// its first page, so tagging this link would relabel every visit as a DM.
+const bookHref = '/first-visit';
 
 const stories: { name: string; quote: string }[] = [
   {

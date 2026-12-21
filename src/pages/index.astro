@@ -174,6 +174,9 @@ const heroPhotos = [
             See our approach
           </Button>
         </div>
+        <p class="hero-price-note hero-stagger">
+          First visit $99 flat. <a href="/what-it-costs">See what getting started costs</a>
+        </p>
       </div>
 
       <div class="hero-stack" data-stack>
@@ -722,6 +725,18 @@ const heroPhotos = [
     gap: 0.75rem;
     flex-wrap: wrap;
   }
+  /* Price answer above the fold: visitors from social go straight for cost
+     and rarely scroll the homepage (PostHog replays, Dec 2026). */
+  .hero-price-note {
+    margin: 1.1rem 0 0;
+    font-size: var(--text-sm, 0.95rem);
+    color: var(--color-mute);
+  }
+  .hero-price-note a {
+    font-weight: 600;
+    color: var(--color-brand-primary-dark);
+    white-space: nowrap;
+  }
   /* Entrance stagger walks the eye headline -> subtitle -> CTA in reading
      order. JS-gated; reduced-motion renders static below. */
   :global(html.js) .hero-stagger {
@@ -731,6 +746,7 @@ const heroPhotos = [
   }
   :global(html.js) .hero-stagger:nth-child(2) { animation-delay: 110ms; }
   :global(html.js) .hero-stagger:nth-child(3) { animation-delay: 220ms; }
+  :global(html.js) .hero-stagger:nth-child(4) { animation-delay: 330ms; }
   @keyframes hero-rise {
     to {
       opacity: 1;
