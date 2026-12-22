@@ -295,7 +295,7 @@ const heroPhotos = [
         {[0, 1, 2, 3].map((copy) => (
           <ul class="lab-list" role={copy === 0 ? 'list' : 'presentation'} aria-hidden={copy === 0 ? undefined : 'true'}>
             {labPartners.map((p) => (
-              <li><img src={p.src} alt={copy === 0 ? p.alt : ''} loading="lazy" decoding="async" width={p.width} height={p.height} /></li>
+              <li><img src={p.src} alt={p.alt} loading="lazy" decoding="async" width={p.width} height={p.height} /></li>
             ))}
           </ul>
         ))}

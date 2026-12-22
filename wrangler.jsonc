@@ -5,7 +5,11 @@
 	"main": "./src/worker.ts",
 	"assets": {
 		"directory": "./dist",
-		"binding": "ASSETS"
+		"binding": "ASSETS",
+		// Worker runs before static files so src/worker.ts can 301 the bare
+		// domain to www and drop /page/ and /page.html variants (the asset
+		// layer would answer those itself with a temporary 307).
+		"run_worker_first": true
 	},
 	// src/pages/api/guide-signup.ts talks to Brevo. The old MAUTIC_BASE_URL and
 	// MAUTIC_GUIDE_FORM_ID vars lived here and are gone with that instance.

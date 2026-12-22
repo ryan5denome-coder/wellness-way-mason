@@ -26,6 +26,8 @@ export default defineConfig({
         !page.includes('/links') &&
         // /gift is the Gift of Health card's QR destination: noindex, card holders only
         !page.includes('/gift') &&
+        // /privacy-policy is noindex; listing it here contradicts that
+        !page.includes('/privacy-policy') &&
         !page.includes('/uploads/') &&
         !page.includes('/_'),
       changefreq: 'weekly',

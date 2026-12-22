@@ -40,6 +40,35 @@ export default {
   async fetch(request: Request, env: unknown, ctx: ExecutionContext) {
     const url = new URL(request.url);
     if (url.pathname.startsWith('/rel/')) return relay(request, url);
+
+    // One canonical address. The bare domain served full pages, so SEO
+    // scanners saw two copies of the site. Send it to www, permanently.
+    if (url.hostname === 'thewellnesswaymason.com') {
+      url.hostname = 'www.thewellnesswaymason.com';
+      url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
+    }
+
+    // Astro answers /page/ and /page.html with a 307 (temporary). Search
+    // engines want a 301 so they drop the variant, so redirect them here.
+    // /admin (Decap CMS) is left alone: it lives at /admin/index.html.
+    if (!url.pathname.startsWith('/admin')) {
+      let path = url.pathname;
+      if (path.endsWith('/index.html')) path = path.slice(0, -'index.html'.length);
+      else if (path.endsWith('.html')) path = path.slice(0, -'.html'.length);
+      if (path.length > 1 && path.endsWith('/')) path = path.replace(/\/+$/, '');
+      if (path !== url.pathname) {
+        url.pathname = path || '/';
+        return Response.redirect(url.toString(), 301);
+      }
+    }
+    // Static files first, through the asset layer, so public/_redirects
+    // (old Wix URLs) and public/_headers keep applying. Anything it does not
+    // have (API routes, the 404 page) falls through to Astro.
+    if (request.method === 'GET' || request.method === 'HEAD') {
+      const asset = await (env as { ASSETS: Fetcher }).ASSETS.fetch(request);
+      if (asset.status !== 404) return asset;
+    }
     // @ts-expect-error handler's env/ctx types come from the adapter
     return handle(request, env, ctx);
   },
