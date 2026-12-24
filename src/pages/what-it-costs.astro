@@ -162,6 +162,7 @@ const visitSteps = [
       <article class="price-card">
         <h3>First visit</h3>
         <p class="price-lead">45 minutes. In person in Mason, Ohio, or by video or phone from anywhere.</p>
+        <p class="rate-for">Health restoration</p>
         <div class="rate-pair">
           <p class="rate">
             <span class="rate-amount">$99</span>
@@ -172,6 +173,11 @@ const visitSteps = [
             <span class="rate-when">starting February 1, 2027</span>
           </p>
         </div>
+        <p class="rate-for">Chiropractic</p>
+        <p class="rate rate-single">
+          <span class="rate-amount">$99</span>
+          <span class="rate-when">in person, and staying at $99</span>
+        </p>
         <p class="price-detail">
           Video and phone visits are health restoration coaching. They cover functional labs and testing, diet and lifestyle coaching, and supplements. Chiropractic care is in person at the Mason office.
         </p>
@@ -283,7 +289,7 @@ const visitSteps = [
         </Button>
       </div>
       <p class="book-dates">
-        The first visit is $99 through January 31, 2027, and $175 starting February 1, 2027.
+        A health restoration first visit is $99 through January 31, 2027, and $175 starting February 1, 2027. A chiropractic first visit stays $99.
       </p>
       <p class="book-phone">
         Questions first? Call <a href={`tel:${clinic.phoneTel}`}>{clinic.phone}</a>.
@@ -473,6 +479,11 @@ const visitSteps = [
     font-size: 1.02rem;
     line-height: 1.6;
     color: var(--color-ink);
+  }
+  .rate-for {
+    margin: 0;
+    font-weight: 650;
+    color: var(--color-ink-strong);
   }
   .rate-pair {
     display: grid;
