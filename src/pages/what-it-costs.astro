@@ -8,8 +8,9 @@ import { clinic } from '../lib/site';
 /**
  * /what-it-costs
  *
- * Destination for the ManyChat "Cost" answer. Stories first, then prices,
- * then a booking link to /first-visit. Not in the main nav.
+ * Destination for the ManyChat "Cost" answer. Prices first, then patient
+ * stories, then the first visit and booking. Not in the main nav. Prices lead
+ * because most visitors tapped "The prices" to skip the stories (Dec 2026).
  *
  * Indexable on purpose. The URL has no condition and no campaign code, the
  * prices are the same ones already published on /first-visit and /testing,
@@ -17,14 +18,9 @@ import { clinic } from '../lib/site';
  * inclusion follows from that (no filter entry).
  *
  * Quotes are public patient reviews, trimmed with ellipses only. The page
- * does not name where they were posted. Header and mobile book bar point
- * at /first-visit, not at the scheduling portal.
+ * does not name where they were posted. Every Book button
+ * goes to the scheduling portal, same as the rest of the site.
  */
-
-// Plain link on purpose: the page is now linked from the bio page, Pricing,
-// the homepage and the footer. PostHog keeps each visit's real source from
-// its first page, so tagging this link would relabel every visit as a DM.
-const bookHref = '/first-visit';
 
 const stories: { name: string; quote: string }[] = [
   {
@@ -125,8 +121,7 @@ const visitSteps = [
 
 <BaseLayout
   title="What It Costs to Get Started"
-  description="What a first visit, lab testing, a Plan of Care visit, and care plans cost at The Wellness Way in Mason, Ohio. Self-pay. Patient stories come before the prices."
-  bookHref={bookHref}
+  description="What a first visit, lab testing, a Plan of Care visit, and care plans cost at The Wellness Way in Mason, Ohio. Self-pay. Every price is written out."
 >
   <section class="hero" aria-labelledby="cost-hero-title">
     <div class="hero-inner">
@@ -136,58 +131,19 @@ const visitSteps = [
         <h1 id="cost-hero-title">What it costs to get started</h1>
         <p class="lede">
           Self-pay, in person in Mason, Ohio, or by video or phone from anywhere.
-          The numbers are written out below. First, what it is like to be listened to and cared for here.
+          The numbers are right below, followed by what it is like to be listened to and cared for here.
         </p>
       </div>
       <nav class="hero-jump" aria-label="On this page">
         <p class="hero-jump-label">On this page</p>
         <ol>
-          <li><a href="#stories">Patient stories</a></li>
           <li><a href="#prices">The prices</a></li>
+          <li><a href="#stories">Patient stories</a></li>
           <li><a href="#first-visit">Your first visit</a></li>
         </ol>
       </nav>
     </div>
   </section>
-
-  <SectionContainer
-    width="wide"
-    spacing="lg"
-    background="paper-warm-tint"
-    id="stories"
-    labelledBy="stories-title"
-    class="cost-section"
-  >
-    <div class="section-intro">
-      <p class="eyebrow">In their words</p>
-      <h2 id="stories-title">What patients say about being here</h2>
-      <p>Notes from people who have sat down with Dr. Ryan, in the Mason office and on a video visit.</p>
-    </div>
-
-    <ul class="story-wall">
-      {stories.map((story) => (
-        <li>
-          <figure class="testimonial-card">
-            <p class="stars" role="img" aria-label="5 stars">
-              {Array.from({ length: 5 }).map(() => (
-                <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
-                  <path
-                    fill="currentColor"
-                    d="M10 1.7 12.2 6.4l5.1.6-3.8 3.4.9 5-4.4-2.4-4.4 2.4.9-5L2.7 7l5.1-.6L10 1.7z"
-                  />
-                </svg>
-              ))}
-            </p>
-            <blockquote>
-              <p>“{story.quote}”</p>
-            </blockquote>
-            <figcaption>{story.name}</figcaption>
-          </figure>
-        </li>
-      ))}
-    </ul>
-    <p class="stories-note">Individual experiences vary.</p>
-  </SectionContainer>
 
   <SectionContainer
     width="wide"
@@ -260,6 +216,45 @@ const visitSteps = [
   <SectionContainer
     width="wide"
     spacing="lg"
+    background="paper-warm-tint"
+    id="stories"
+    labelledBy="stories-title"
+    class="cost-section"
+  >
+    <div class="section-intro">
+      <p class="eyebrow">In their words</p>
+      <h2 id="stories-title">What patients say about being here</h2>
+      <p>Notes from people who have sat down with Dr. Ryan, in the Mason office and on a video visit.</p>
+    </div>
+
+    <ul class="story-wall">
+      {stories.map((story) => (
+        <li>
+          <figure class="testimonial-card">
+            <p class="stars" role="img" aria-label="5 stars">
+              {Array.from({ length: 5 }).map(() => (
+                <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M10 1.7 12.2 6.4l5.1.6-3.8 3.4.9 5-4.4-2.4-4.4 2.4.9-5L2.7 7l5.1-.6L10 1.7z"
+                  />
+                </svg>
+              ))}
+            </p>
+            <blockquote>
+              <p>“{story.quote}”</p>
+            </blockquote>
+            <figcaption>{story.name}</figcaption>
+          </figure>
+        </li>
+      ))}
+    </ul>
+    <p class="stories-note">Individual experiences vary.</p>
+  </SectionContainer>
+
+  <SectionContainer
+    width="wide"
+    spacing="lg"
     background="paper-soft"
     id="first-visit"
     labelledBy="first-visit-title"
@@ -283,7 +278,7 @@ const visitSteps = [
 
     <div class="book-panel">
       <div class="book-action">
-        <Button href={bookHref} variant="primary" size="lg" iconAfter>
+        <Button href={clinic.bookingUrl} variant="primary" size="lg" external iconAfter>
           Book your first visit
         </Button>
       </div>
