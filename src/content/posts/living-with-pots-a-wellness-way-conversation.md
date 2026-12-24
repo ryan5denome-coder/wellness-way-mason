@@ -149,6 +149,12 @@ If you're living with POTS, you're dealing with more than a heart-rate change: y
 
 At The Wellness Way - Mason, we don't guess — we test. We use targeted lab work to look at the three T's that influence health (Thoughts, Traumas, and Toxins) and how they interact with your nervous system, immune system, and circulatory regulation. Our focus is health restoration through education and lifestyle, working alongside your cardiologist, autonomic specialist, or primary care team, not replacing them. POTS is a serious autonomic condition, and proper diagnosis through tilt-table testing and specialist evaluation is essential.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">You don’t have to sort this out alone</h2>
+<p>Bring what you already have: past labs, notes on your symptoms, and what your cardiologist or specialist has told you. At your first visit, Dr. Ryan DeNome, D.C. listens, goes through it with you, and talks through which testing makes sense. We work alongside your medical team, not in place of it.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Autoimmune Conditions](/conditions/autoimmune)**
