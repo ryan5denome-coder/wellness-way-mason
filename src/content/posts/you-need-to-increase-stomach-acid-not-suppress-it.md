@@ -73,6 +73,12 @@ The Wellness Way is here to help you uncover the underlying drivers and get your
 
 **Ready to take the first step?** Contact The Wellness Way – Mason today for a personalized approach to digestive health.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Find out before you change anything</h2>
+<p>Too much acid and too little can feel a lot alike. Bring your history, past labs, and a list of what you take. Dr. Ryan DeNome, D.C. goes through it with you and talks through which testing makes sense. Don’t stop a prescribed medication without talking to your prescriber.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Digestive Issues](/conditions/digestive-issues)**

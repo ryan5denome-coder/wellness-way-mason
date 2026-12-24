@@ -67,6 +67,12 @@ There's no reason to white-knuckle another random elimination diet or accept "my
 
 If you're tired of guessing what's bothering you, [schedule a consultation](https://neoplatform.com/dd6a54e3c98/self-registration) or call the clinic at (283) 223-8376, and let's get you some real answers.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Not sure which test you need?</h2>
+<p>You don’t have to pick one before you book. Tell us what you react to and when, and Dr. Ryan DeNome, D.C. will talk through which testing makes sense for you. If you’ve ever had trouble breathing or swelling after a food, see an allergist and keep avoiding it.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - [Allergies & Food Sensitivities](/conditions/allergies)

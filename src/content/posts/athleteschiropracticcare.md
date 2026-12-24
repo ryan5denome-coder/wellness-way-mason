@@ -39,6 +39,12 @@ When your body is aligned and working well, you'll have more power, endurance, a
 
 At _The Wellness Way Mason_, we help athletes of all levels stay strong, recover faster, and prevent injuries (no drugs, no surgery). Call today to schedule your appointment and experience the difference chiropractic can make.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Start with one visit</h2>
+<p>Tell us your sport, your training load, and what keeps bothering you. Your first chiropractic visit with Dr. Ryan DeNome, D.C. includes a history, an exam, and your first adjustment, with X-rays only if they’re clinically indicated. Soft tissue work, cupping, and scraping are included when you need them.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/pricing">See pricing</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Joint and Muscle Pain](/conditions/joint-and-muscle-pain)**

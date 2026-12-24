@@ -109,6 +109,12 @@ Whether you're seeking relief from chronic pain, supporting your child's develop
 
 [**Contact us today**](/contact) **to schedule your CranioSacral Therapy session and discover how this gentle approach can transform your well-being—at any age.**
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Wondering if this is a fit?</h2>
+<p>Start with a conversation. Tell us what’s been going on, for you or your child, and Dr. Ryan DeNome, D.C. will give you an honest read on whether hands-on care makes sense. We work alongside your medical team, not in place of it.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/pricing">See pricing</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Mental Health and Brain](/conditions/mental-health-brain)**

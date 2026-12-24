@@ -49,6 +49,12 @@ _Note: The Wellness Way - Mason works alongside your medical doctor, not instead
 
 📞 [Call (283) 223-8376](tel:+12832238376) us or [book online](https://neoplatform.com/dd6a54e3c98/self-registration) today to get started!
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Bring the “normal” results</h2>
+<p>We’d like to see them. Bring your labs, your imaging, and your story. Dr. Ryan DeNome, D.C. listens, goes through it with you, and talks through whether further testing makes sense. You’ll leave with a clear next step.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Fatigue and Low Energy](/conditions/fatigue)**

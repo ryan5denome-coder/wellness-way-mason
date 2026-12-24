@@ -81,6 +81,12 @@ Let's get a different perspective today! [Call (283) 223-8376](tel:+12832238376)
 
 > **Important:** Do not stop or adjust statins or any cardiovascular medication without your prescribing physician. Medication decisions stay with your cardiologist or primary care doctor. Our role is to help you understand what's underneath the numbers so you and your doctor can make better-informed decisions over time.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Understand what’s behind your numbers</h2>
+<p>Bring your recent cholesterol labs and a list of your medications. Dr. Ryan DeNome, D.C. goes through them with you and talks through which further testing makes sense. Keep taking what your doctor prescribed. We work alongside your cardiologist or primary care doctor.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Heart Health Beyond a Lipid Panel](/conditions/heart-disease)**

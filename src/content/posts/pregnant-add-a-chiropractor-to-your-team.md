@@ -67,6 +67,12 @@ If you're pregnant and looking for support through the changes your body is goin
 
 👉 Curious if the Webster Technique is right for you? Reach out to a certified prenatal chiropractor near you or contact us at The Wellness Way - Mason. We're here to support your pregnancy naturally, the way God designed.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Add us to your birth team</h2>
+<p>Dr. Ryan DeNome, D.C. is Webster-certified. Tell us how far along you are and how you’re feeling, and he’ll walk you through what a gentle prenatal visit looks like before you start. We’re glad to coordinate with your OB or midwife.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/pricing">See pricing</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Hormone Imbalance](/conditions/hormone-imbalance)**

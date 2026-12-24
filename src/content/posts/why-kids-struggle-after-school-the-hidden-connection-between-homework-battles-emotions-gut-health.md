@@ -123,9 +123,11 @@ If you want to understand what's really going on beneath the meltdowns, emotions
 
 Let's test, not guess, so your child can thrive at school, at home, and everywhere in between!
 
-Connection
-
-Homework Battles, Emotions, Gut Health & Chiropractic Care
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">You know your child best</h2>
+<p>Tell us what the after-school hours look like at your house. Bring any past labs and notes on food, sleep, and mood. Dr. Ryan DeNome, D.C. listens and talks through what makes sense to look at first. We work alongside your pediatrician.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
 
 ## Related at The Wellness Way - Mason
 

@@ -83,6 +83,12 @@ You don't have to organize your life around your leg pain. You don't have to liv
 
 If sciatic nerve pain is wearing you down, [schedule a consultation](https://neoplatform.com/dd6a54e3c98/self-registration) or call the clinic at (283) 223-8376. We serve patients across Mason, West Chester, Loveland, Lebanon, and the greater Cincinnati area, and we'll work to address what's actually driving the irritation, not just quiet it.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">What happens at your first visit</h2>
+<p>Dr. Ryan DeNome, D.C. takes a history, does an exam, and explains what he finds. X-rays are taken only if they’re clinically indicated, and your first adjustment is included. New weakness, numbness in the groin, or trouble with your bladder or bowels is an emergency, so go to the ER.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/pricing">See pricing</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - [Joint & Muscle Pain](/conditions/joint-and-muscle-pain)

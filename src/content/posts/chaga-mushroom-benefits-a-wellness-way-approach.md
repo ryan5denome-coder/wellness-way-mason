@@ -49,6 +49,12 @@ While Chaga is powerful, not everyone's body responds to it the same way. At **T
 
 Instead of chasing symptoms, we work to support the body's own healing capacity through health restoration. Chaga is just one of the many tools we use to support that process.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Not sure what your body needs?</h2>
+<p>You don’t have to guess your way through the supplement aisle. At your first visit, Dr. Ryan DeNome, D.C. listens, looks at any labs you already have, and talks through which testing makes sense before anyone suggests a supplement. Bring a list of everything you take, including prescriptions.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Autoimmune Conditions](/conditions/autoimmune)**

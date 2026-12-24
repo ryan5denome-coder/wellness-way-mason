@@ -58,6 +58,12 @@ Chiropractic care won't "supercharge" your immune system, and anyone promising t
 
 If you want a whole-person look at what's actually affecting how you feel this season, [schedule a consultation](https://neoplatform.com/dd6a54e3c98/self-registration) or call the clinic at (283) 223-8376.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Want an honest read on your own health?</h2>
+<p>Tell us what’s been going on and bring any labs you already have. Dr. Ryan DeNome, D.C. will talk through what may help, what the evidence supports, and whether we’re the right fit. You’ll leave with a clear next step either way.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## References
 
 1. Chow N, Hogg-Johnson S, Mior S, et al. Assessment of Studies Evaluating Spinal Manipulative Therapy and Infectious Disease and Immune System Outcomes: A Systematic Review. *JAMA Network Open.* 2021;4(4):e215493. [PMID: 33847753](https://pubmed.ncbi.nlm.nih.gov/33847753/)

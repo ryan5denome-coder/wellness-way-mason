@@ -73,6 +73,12 @@ You don't have to choose between trusting your gut as a parent and trusting your
 
 If your child is struggling to focus and you want to understand what's underneath it, [schedule a discovery consultation](https://neoplatform.com/dd6a54e3c98/self-registration) or call the clinic at (283) 223-8376. We'll listen to the whole story, look at what's actually going on, and build a plan with you, alongside your child's care team.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">What to bring to your child’s first visit</h2>
+<p>Bring past labs, school notes, and what you’ve noticed about food, sleep, and focus. Dr. Ryan DeNome, D.C. listens to the whole story and talks through which testing makes sense. We work alongside your child’s pediatrician and care team, and medication decisions stay with the prescriber.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - [Mental Health & Brain](/conditions/mental-health-brain)

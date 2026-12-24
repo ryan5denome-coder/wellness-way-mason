@@ -57,6 +57,12 @@ If you're where I was (scared, confused, being told to "just take it out"), paus
 
 Ask questions. Dig deeper. Your body deserves it. And so do you.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Want help asking better questions?</h2>
+<p>This is one person’s story, not advice to skip surgery. Bring your imaging and labs, and Dr. Ryan DeNome, D.C. will go through them with you, alongside your doctor or surgeon. Severe belly pain, fever, or yellowing skin or eyes needs emergency care right away.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Digestive Issues](/conditions/digestive-issues)**

@@ -85,6 +85,12 @@ Don't wait until you're fighting off a cold to take action.
 
 **Schedule your immune and gut health testing today at The Wellness Way - Mason**. Let's get your body in balance before the sugar season begins, so you can enjoy the holidays with strength, energy, and peace of mind.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Start with what your body is telling you</h2>
+<p>If you seem to catch everything going around, there’s a reason worth looking for. Bring past labs and a list of what you take. Dr. Ryan DeNome, D.C. goes through it with you and talks through which testing makes sense for you.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Hidden Allergies](/conditions/allergies)**

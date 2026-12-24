@@ -77,6 +77,12 @@ At **The Wellness Way - Mason**, we believe in fueling your body with food that 
 
 - **Batch it:** Double the recipe for lunch leftovers or a quick dinner later in the week.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Eating well and still feeling off?</h2>
+<p>A good dinner goes a long way. If you’re cooking like this and still don’t feel right, see which labs we run and what each one costs.</p>
+<p class="next-step-links"><a href="/testing#catalog">See every lab and its price</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Weight That Won't Move](/conditions/weight-loss)**

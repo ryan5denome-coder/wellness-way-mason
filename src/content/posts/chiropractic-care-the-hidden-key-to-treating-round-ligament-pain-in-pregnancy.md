@@ -59,6 +59,12 @@ If you're struggling with round ligament pain or want to stay proactive with you
 
 Call us today at [283-223-8376](/contact) or **schedule your prenatal consultation** [**online**](https://neoplatform.com/dd6a54e3c98/self-registration) to support a healthier, more comfortable pregnancy.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">You don’t have to just push through it</h2>
+<p>Tell us how far along you are and where it hurts. Dr. Ryan DeNome, D.C. is Webster-certified and uses gentle techniques suited to pregnancy. We’re glad to coordinate with your OB or midwife, and new or severe pain should always go to them first.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/pricing">See pricing</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Joint and Muscle Pain](/conditions/joint-and-muscle-pain)**

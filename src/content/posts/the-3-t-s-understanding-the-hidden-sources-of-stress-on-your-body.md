@@ -73,6 +73,12 @@ If you're feeling off, physically, mentally, or emotionally, the 3 T's are a use
 
 If you want to understand what's filling your bucket, [schedule a discovery consultation](https://neoplatform.com/dd6a54e3c98/self-registration) or call the clinic at (283) 223-8376.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Which T is weighing on you?</h2>
+<p>You don’t need to figure that out before you come in. Tell us what’s been going on, bring any labs you have, and Dr. Ryan DeNome, D.C. will help you sort through it and choose a sensible place to start.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - [Autoimmune Patterns](/conditions/autoimmune)

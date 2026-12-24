@@ -39,6 +39,12 @@ Here's a simple recipe I use whenever I'm craving a yogurt parfait:
 
 If you've been told dairy "should be fine" but you still feel off after eating it, your body might be telling you something. Hidden food sensitivities (even to foods that look healthy) are one of the most common patterns we see. [Food allergy testing](/post/why-you-should-get-your-allergies-tested-even-if-you-think-you-know-what-s-bothering-you) is one way to ask why instead of guessing.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Wondering if dairy bothers you?</h2>
+<p>You don’t have to guess, or cut out everything at once. See which food reaction tests we run and what each one costs.</p>
+<p class="next-step-links"><a href="/testing#catalog">See every lab and its price</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Digestive Issues](/conditions/digestive-issues)**

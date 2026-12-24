@@ -43,6 +43,13 @@ So next time you reach for the salt shaker, make it **Redmond Real Salt**. Your 
 
 Use code **TWWMASON** for 15% off.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Curious what your body is missing?</h2>
+<p>Good salt is a simple swap. If you eat well and still feel off, testing can help show why. See which labs we run and what each one costs.</p>
+<p>If you have high blood pressure, or heart or kidney disease, ask your doctor before changing your salt.</p>
+<p class="next-step-links"><a href="/testing#catalog">See every lab and its price</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Thyroid Testing in Mason, OH](/conditions/thyroid)**

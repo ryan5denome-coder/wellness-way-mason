@@ -59,6 +59,12 @@ Whether your baby is struggling with latching, digestion, or simply needs a well
 
 If you'd like to learn more or schedule an appointment for your newborn, contact [**The Wellness Way - Mason**](/contact) today. We'd be honored to support your family through one of life's biggest moments.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Bring your baby, and your questions</h2>
+<p>You know your baby best. Tell us about the birth, feeding, and sleep, and Dr. Ryan DeNome, D.C. will explain what he finds and what he’d suggest before doing anything. Techniques for babies are gentle and low force. We work alongside your pediatrician, so keep those visits too.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/pricing">See pricing</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Mental Health and Brain](/conditions/mental-health-brain)**

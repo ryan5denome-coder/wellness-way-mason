@@ -95,6 +95,12 @@ Schedule your functional testing and consultation today at **The Wellness Way - 
 
 Let's find out what your body is trying to tell you, and take the next step toward feeling more like yourself again.
 
+<aside class="next-step" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Bring your labs and your questions</h2>
+<p>Bring your past bloodwork and what your rheumatologist has told you. Dr. Ryan DeNome, D.C. goes through it with you and talks through which further testing makes sense. We work alongside your rheumatologist, not in place of them, so stay on the treatment they’ve prescribed.</p>
+<p class="next-step-links"><a class="next-step-book" href="https://neoplatform.com/dd6a54e3c98/self-registration" target="_blank" rel="noopener noreferrer">Book Your Appointment</a> <a href="/what-it-costs">See what it costs</a></p>
+</aside>
+
 ## Related at The Wellness Way - Mason
 
 - **[Autoimmune Conditions](/conditions/autoimmune)**
